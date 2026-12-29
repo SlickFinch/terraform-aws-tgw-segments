@@ -4,7 +4,7 @@ provider "aws" {
 
 module "transit_gateway" {
   source  = "terraform-aws-modules/transit-gateway/aws"
-  version = "~> 3.3"
+  version = "3.3.1"
 
   name                                   = "acme-network-usw2-tgw"
   enable_auto_accept_shared_attachments  = false
